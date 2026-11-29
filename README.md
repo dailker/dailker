@@ -28,6 +28,13 @@
 <table>
   <tr>
     <td align="center" width="170">
+      <a href="https://pub-5efab25b70e0472ca4a430587300d864.r2.dev/AutoCAD%20Design%20DraftingADSK-152-31161.pdf">
+        <img src="https://pub-5efab25b70e0472ca4a430587300d864.r2.dev/autodesk_badge.png" alt="Autodesk Certified Professional: AutoCAD Design and Drafting badge" width="110" />
+      </a><br/>
+      <b>AutoCAD Certified Professional</b><br/>
+      <sub>Design and Drafting · Nov 2026<br/>ID ADSK-152-31161</sub>
+    </td>
+    <td align="center" width="170">
       <a href="https://pub-5efab25b70e0472ca4a430587300d864.r2.dev/CompTIA_Cloudplus_ce_certificate_2026.pdf">
         <img src="https://pub-5efab25b70e0472ca4a430587300d864.r2.dev/comptia_cloudplus_cert_badge.png" alt="CompTIA Cloud+ certification badge" width="110" />
       </a><br/>
@@ -41,6 +48,8 @@
       <b>Google IT Support</b><br/>
       <sub>Jun 2025 · ID MPOZ6AWYJ4RJ</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="170">
       <img src="https://img.shields.io/badge/Postman-Student%20Expert-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman Student Expert" /><br/>
       <b>Postman Student Expert</b><br/>
